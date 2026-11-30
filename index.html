@@ -215,6 +215,12 @@
     .hero h1 { font-size: 28px; }
     #intro h1 { font-size: 24px; }
     nav .links { display: none; }
+   
+     @media (max-width: 600px) {
+    #short-info [style*="grid"] { grid-template-columns: 1fr; }
+    #intro h1 { font-size: 22px; }
+    #intro .role { font-size: 14px; }
+  }
   }
 
   /* ===== Видео-фон (YouTube) ===== */
@@ -281,7 +287,7 @@
   <div class="bg-fallback"></div>
   <div class="bg-scale">
     <video autoplay muted loop playsinline preload="auto" id="bg-vid">
-      <source src="video\fon_detroit.mp4">
+      <source src="video/fon_detroit.mp4">
     </video>
   </div>
   <div class="bg-overlay"></div>
